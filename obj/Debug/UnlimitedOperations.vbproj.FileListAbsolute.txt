@@ -1,0 +1,11 @@
+C:\Users\utente\Desktop\Computer\Developing\Progetti\UnlimitedOperations\UnlimitedOperations\bin\Debug\UnlimitedOperations.exe.config
+C:\Users\utente\Desktop\Computer\Developing\Progetti\UnlimitedOperations\UnlimitedOperations\bin\Debug\UnlimitedOperations.exe
+C:\Users\utente\Desktop\Computer\Developing\Progetti\UnlimitedOperations\UnlimitedOperations\bin\Debug\UnlimitedOperations.pdb
+C:\Users\utente\Desktop\Computer\Developing\Progetti\UnlimitedOperations\UnlimitedOperations\bin\Debug\UnlimitedOperations.xml
+C:\Users\utente\Desktop\Computer\Developing\Progetti\UnlimitedOperations\UnlimitedOperations\obj\Debug\UnlimitedOperations.MainForm.resources
+C:\Users\utente\Desktop\Computer\Developing\Progetti\UnlimitedOperations\UnlimitedOperations\obj\Debug\UnlimitedOperations.Resources.resources
+C:\Users\utente\Desktop\Computer\Developing\Progetti\UnlimitedOperations\UnlimitedOperations\obj\Debug\UnlimitedOperations.vbproj.GenerateResource.cache
+C:\Users\utente\Desktop\Computer\Developing\Progetti\UnlimitedOperations\UnlimitedOperations\obj\Debug\UnlimitedOperations.exe
+C:\Users\utente\Desktop\Computer\Developing\Progetti\UnlimitedOperations\UnlimitedOperations\obj\Debug\UnlimitedOperations.xml
+C:\Users\utente\Desktop\Computer\Developing\Progetti\UnlimitedOperations\UnlimitedOperations\obj\Debug\UnlimitedOperations.pdb
+C:\Users\utente\Desktop\Computer\Developing\Progetti\UnlimitedOperations\UnlimitedOperations\obj\Debug\UnlimitedOperations.vbprojAssemblyReference.cache
